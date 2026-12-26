@@ -24,7 +24,7 @@
 
     <div class="hero-content">
       <div class="avatar-wrapper">
-        <img src="photo.jpeg" alt="Oussama Elhabchi" class="avatar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <img src="profil_pic.png" alt="Oussama Elhabchi" class="avatar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
         <div class="avatar" aria-hidden="true" style="display:none;align-items:center;justify-content:center;background:linear-gradient(135deg,#181e27,#0d1117);font-size:48px;font-weight:800;color:#d8a74a;">OE</div>
         <span class="pfe-badge">Stage PFE<br>Fév. 2027</span>
       </div>
@@ -63,7 +63,7 @@
 
       <div class="actions">
         <a href="#projets" class="btn btn-primary">Découvrir mes projets ↗</a>
-        <a href="cv.pdf" download="CV_Oussama_Elhabchi.pdf" class="btn btn-outline">Télécharger mon CV</a>
+        <a href="CV_Oussama_Elhabchi.pdf" download="CV_Oussama_Elhabchi.pdf" class="btn btn-outline">Télécharger mon CV</a>
         <a href="#contact" class="btn btn-outline">Me contacter</a>
       </div>
 
@@ -78,8 +78,8 @@
     <!-- BANDEAU DÉFILANT BLEU CIEL -->
     <div class="ticker">
       <div class="ticker-track">
-        <span>C / C++ Embarqué</span> · <span>STM32 &amp; ESP32</span> · <span>CAN / UDS / LIN</span> · <span>ADAS &amp; Cycle en V</span> · <span>MATLAB / Simulink</span> · <span>Stateflow &amp; MBD</span> · <span>VHDL / FPGA (Basys 2)</span> · <span>Microwind &amp; DSCH</span> · <span>Xilinx ISE</span> · <span>Siemens TIA Portal</span> · <span>Profibus &amp; EtherCAT</span> · <span>KiCad &amp; Proteus</span> · <span>Python / ML</span> ·
-        <span>C / C++ Embarqué</span> · <span>STM32 &amp; ESP32</span> · <span>CAN / UDS / LIN</span> · <span>ADAS &amp; Cycle en V</span> · <span>MATLAB / Simulink</span> · <span>Stateflow &amp; MBD</span> · <span>VHDL / FPGA (Basys 2)</span> · <span>Microwind &amp; DSCH</span> · <span>Xilinx ISE</span> · <span>Siemens TIA Portal</span> · <span>Profibus &amp; EtherCAT</span> · <span>KiCad &amp; Proteus</span> · <span>Python / ML</span> ·
+        <span>C / C++ Embarqué</span> · <span>STM32 &amp; ESP32</span> · <span>CAN / UDS / LIN</span>. <span> Quartus </span> · <span>ADAS &amp; Cycle en V</span> · <span>MATLAB / Simulink</span> · <span>Stateflow &amp; MBD</span> · <span>VHDL / FPGA (altera)</span> · <span>Microwind &amp; DSCH</span> · <span>Xilinx ISE</span> · <span>Siemens TIA Portal</span> · <span>Profibus &amp; EtherCAT</span> · <span>KiCad &amp; Proteus</span> · <span>Python / ML</span> ·
+        <span>C / C++ Embarqué</span> · <span>STM32 &amp; ESP32</span> · <span>CAN / UDS / LIN</span>. <span> Quartus </span>  · <span>ADAS &amp; Cycle en V</span> · <span>MATLAB / Simulink</span> · <span>Stateflow &amp; MBD</span> · <span>VHDL / FPGA (altera)</span> · <span>Microwind &amp; DSCH</span> · <span>Xilinx ISE</span> · <span>Siemens TIA Portal</span> · <span>Profibus &amp; EtherCAT</span> · <span>KiCad &amp; Proteus</span> · <span>Python / ML</span> ·
       </div>
     </div>
   </header>
@@ -163,6 +163,7 @@
           <li>KiCad (PCB), Proteus &amp; PSpice</li>
           <li>LabVIEW (acquisition &amp; supervision)</li>
           <li>Machine Learning Python (Random Forest, SVM, KNN)</li>
+          <li>Vision embarquée : OpenCV &amp; MediaPipe (Raspberry Pi 4)</li>
         </ul>
       </div>
 
@@ -245,7 +246,7 @@
       <p class="section-sub" style="color: #94a3b8;">Des projets concrets — de l'électronique automobile et ADAS aux systèmes embarqués, PCB, FPGA, CMOS et Machine Learning.</p>
 
       <div class="proj-filters">
-        <button class="pf-btn active" onclick="filterProjects('all', this)">Tous (9)</button>
+        <button class="pf-btn active" onclick="filterProjects('all', this)">Tous (10)</button>
         <button class="pf-btn" onclick="filterProjects('automobile', this)">Automobile / ADAS</button>
         <button class="pf-btn" onclick="filterProjects('embarque', this)">Embarqué &amp; PCB</button>
         <button class="pf-btn" onclick="filterProjects('fpga', this)">FPGA / CMOS</button>
@@ -256,7 +257,7 @@
         <!-- Projet 1 -->
         <article class="proj-card" data-cat="automobile embarque">
           <div class="proj-cover">
-            <img src="images/banc-aas.jpg" alt="Banc de Diagnostic ECU AAS" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <img src="imagesbanc-aas.png" alt="Banc de Diagnostic ECU AAS" onclick="openZoom(this.src)" onerror="this.style.display='none'">
             <span class="proj-badge gold">AUTOMOBILE / UDS</span>
           </div>
           <div class="proj-body">
@@ -271,28 +272,28 @@
           </div>
         </article>
 
-        <!-- Projet 2 -->
-        <article class="proj-card" data-cat="automobile ia">
+       <!-- Projet 2 -->
+        <article class="proj-card" data-cat="automobile embarque ia">
           <div class="proj-cover">
-            <img src="images/fatigue-adas.png" alt="Détection de Fatigue Conducteur" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <img src="images/fatigue-adas.png" alt="Détection de Fatigue Conducteur sur Raspberry Pi 4" onclick="openZoom(this.src)" onerror="this.style.display='none'">
             <span class="proj-badge cyan-b">ADAS / IA</span>
           </div>
           <div class="proj-body">
             <h3>Détection de Fatigue Conducteur &amp; Assistance ADAS</h3>
-            <p>Système intelligent de traitement du signal en 7 phases pour détecter la somnolence et sécuriser la conduite autonome.</p>
+            <p>Système embarqué de vision par ordinateur et de traitement du signal en 7 phases pour détecter la somnolence et sécuriser la conduite autonome.</p>
             <ul class="proj-points">
-              <li>Détection faciale/oculaire par webcam PC et calcul PERCLOS</li>
+              <li>Détection faciale et oculaire sur Raspberry Pi 4 avec caméra Raspberry Pi (OpenCV, MediaPipe) et calcul PERCLOS</li>
               <li>Alertes ESP32 (buzzer, vibration, voix) &amp; feux de détresse LED</li>
               <li>Changement de voie ultrasons, régulation vitesse &amp; arrêt simulé</li>
             </ul>
-            <div class="proj-tags"><span>ADAS</span><span>PERCLOS</span><span>ESP32</span><span>Ultrasons</span><span>DSP</span></div>
+            <div class="proj-tags"><span>Raspberry Pi 4</span><span>OpenCV</span><span>MediaPipe</span><span>PERCLOS</span><span>ESP32</span><span>ADAS</span></div>
           </div>
         </article>
 
         <!-- Projet 3 -->
         <article class="proj-card" data-cat="automobile ia">
           <div class="proj-cover">
-            <img src="images/lighting-mil.png" alt="Logique d'Éclairage Automobile MIL" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <img src="imageslighting-mil.png" alt="Logique d'Éclairage Automobile MIL" onclick="openZoom(this.src)" onerror="this.style.display='none'">
             <span class="proj-badge cyan-b">SIMULINK / MIL</span>
           </div>
           <div class="proj-body">
@@ -302,31 +303,20 @@
               <li>Commutateur rotatif, feux de croisement, de route et antibrouillard</li>
               <li>Simulation à pas fixe de 0,004 s sur scénarios 0–60 s (tempo 12 s)</li>
             </ul>
+            <div class="photo-thumbs">
+      <img src="subsys.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+       <img src="foglights.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+       <img src="mainchart.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      </div>
             <div class="proj-tags"><span>MATLAB</span><span>Simulink</span><span>Stateflow</span><span>MIL</span><span>MBD</span></div>
           </div>
         </article>
 
-        <!-- Projet 4 -->
-        <article class="proj-card" data-cat="fpga">
-          <div class="proj-cover">
-            <img src="images/basys2-vhdl.png" alt="Reconnaissance de Motifs FPGA Basys 2" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge purple-b">FPGA / VHDL</span>
-          </div>
-          <div class="proj-body">
-            <h3>Reconnaissance de Motifs sur Image (Basys 2)</h3>
-            <p>Système matériel de reconnaissance de motifs visuels combinant traitement sous MATLAB et architecture VHDL sur FPGA.</p>
-            <ul class="proj-points">
-              <li>Description matérielle VHDL et synthèse sous Xilinx ISE Design Suite</li>
-              <li>Implémentation et validation sur carte FPGA Basys 2 (2026)</li>
-            </ul>
-            <div class="proj-tags"><span>VHDL</span><span>FPGA</span><span>Basys 2</span><span>Xilinx ISE</span><span>MATLAB</span></div>
-          </div>
-        </article>
-
+      
         <!-- Projet 5 -->
         <article class="proj-card" data-cat="fpga">
           <div class="proj-cover">
-            <img src="images/ring-osc-cmos.png" alt="Oscillateur en Anneau CMOS 5 Étages" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <img src="imagesring-osc-cmos.png" alt="Oscillateur en Anneau CMOS 5 Étages" onclick="openZoom(this.src)" onerror="this.style.display='none'">
             <span class="proj-badge cyan-b">CMOS / VLSI</span>
           </div>
           <div class="proj-body">
@@ -336,6 +326,10 @@
               <li>Saisie schématique logique et simulation sous DSCH</li>
               <li>Layout physique et simulation fréquentielle sous Microwind (2026)</li>
             </ul>
+               <div class="photo-thumbs">
+      <img src="simulatio_ocs.png " alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+       <img src="layoutfinal.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      </div>
             <div class="proj-tags"><span>Microwind</span><span>DSCH</span><span>CMOS</span><span>VLSI</span></div>
           </div>
         </article>
@@ -343,70 +337,104 @@
         <!-- Projet 6 -->
         <article class="proj-card" data-cat="fpga">
           <div class="proj-cover">
-            <img src="images/counter-cmos.png" alt="Compteur Binaire 4 Bits CMOS & FPGA" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge cyan-b">CMOS / FPGA</span>
+            <img src="imagescounter-cmo.png" alt="Compteur Binaire 4 Bits CMOS & FPGA" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <span class="proj-badge cyan-b">VHDL / FPGA</span>
           </div>
           <div class="proj-body">
-            <h3>Compteur Binaire 4 Bits CMOS &amp; Synchrone FPGA</h3>
-            <p>Conception du layout transistor d'un compteur binaire 4 bits CMOS associée à une implémentation VHDL synchrone.</p>
+            <h3>Compteur binaire synchrone (conception en VHDL)  &amp; VHDL / Quartus </h3>
+            <p>Conception, modélisation RTL et validation d’un compteur binaire synchrone 8 bits (modulo 256, de 0 à 255) en VHDL sous Intel Quartus II 9.0.</p>
             <ul class="proj-points">
-              <li>Layout physique et vérification transitoire sous Microwind (2026)</li>
-              <li>Compteur binaire synchrone simulé sous Intel Quartus II 9.0</li>
+              
+              <li>Architecture synchrone 8 bits cadencée sur front d’horloge commun, avec remise à zéro et rebouclage automatique de 255 à 0</li>
+              <li>Compilation, synthèse logique et vérification par simulation temporelle (chronogrammes des sorties Q[7:0]) sous Intel Quartus II 9.0</li>
             </ul>
-            <div class="proj-tags"><span>Microwind</span><span>Quartus II</span><span>VHDL</span><span>CMOS</span></div>
+            <div class="photo-thumbs">
+      <img src="codevhdl.png " alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      </div>
+            <div class="proj-tags"><span>Quartus II</span><span>VHDL</span><span>FPGA</span><span>RTL</span></div>
           </div>
         </article>
 
-        <!-- Projet 7 -->
-        <article class="proj-card" data-cat="ia">
-          <div class="proj-cover">
-            <img src="images/ml-faults.png" alt="Classification de Défauts Triphasés ML" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge purple-b">IA / PYTHON</span>
-          </div>
-          <div class="proj-body">
-            <h3>Détection &amp; Classification de Défauts Triphasés</h3>
-            <p>Pipeline de Machine Learning en Python pour identifier et classer automatiquement les défauts sur réseau triphasé.</p>
-            <ul class="proj-points">
-              <li>Classification multi-classes (NO Fault, défauts phase-terre, biphasés et triphasés)</li>
-              <li>Comparaison de Random Forest, SVM et K-Nearest Neighbors (KNN)</li>
-            </ul>
-            <div class="proj-tags"><span>Python</span><span>Random Forest</span><span>SVM</span><span>KNN</span></div>
-          </div>
-        </article>
+      
 
-        <!-- Projet 8 -->
+        <!-- Projet 10 : Régulation de vitesse moteur CC (PIC16F877A) -->
         <article class="proj-card" data-cat="embarque">
           <div class="proj-cover">
-            <img src="images/pcb-motor.png" alt="PCB Commande Moteur CC & Thyristors" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge gold">PCB / PUISSANCE</span>
+            <img src="imagespic-moteur-cc.png.jpeg" alt="Régulation de vitesse d'un moteur CC avec PIC16F877A" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <span class="proj-badge gold">PIC / ASSERVISSEMENT</span>
           </div>
           <div class="proj-body">
-            <h3>Cartes PCB : Commande Moteur CC &amp; Thyristors</h3>
-            <p>Conception schématique et routage de cartes électroniques dédiées à la commande de moteurs et redresseurs.</p>
+            <h3>Régulation de Vitesse d'un Moteur CC (PIC16F877A)</h3>
+            <p>Système embarqué de mesure de vitesse et de régulation d'un moteur à courant continu conçu et simulé sous Proteus.</p>
             <ul class="proj-points">
-              <li>Routage PCB complet sous KiCad pour moteur CC avec encodeur</li>
-              <li>Réalisation d'une carte de commande de thyristors pour redresseur commandé (2025)</li>
+              <li>Acquisition du codeur incrémental (MOTOR-ENCODER) via le périphérique CCP2 en mode capture</li>
+              <li>Commande du moteur via demi-pont en H L293D (+5 V / +12 V) et consigne par potentiomètre avec voltmètre (RA0/AN0)</li>
+              <li>Affichage sur LCD1602 en I2C (SCL/SDA avec résistances de pull-up 4,7 kΩ) et implémentation de régulateurs de vitesse</li>
             </ul>
-            <div class="proj-tags"><span>KiCad</span><span>PCB</span><span>Encodeur</span><span>Thyristors</span></div>
+            <div class="photo-thumbs">
+      <img src="schéma.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      </div>
+            <div class="proj-tags"><span>PIC16F877A</span><span>CCP2 Capture</span><span>L293D</span><span>I2C / LCD1602</span><span>Proteus</span></div>
           </div>
         </article>
 
-        <!-- Projet 9 -->
-        <article class="proj-card" data-cat="embarque">
+        <!-- Projet 11 : Filtrage audio temps réel sur DSP TMS320C6713 -->
+        <article class="proj-card" data-cat="embarque ia">
           <div class="proj-cover">
-            <img src="images/esp32-car.jpg" alt="Véhicule Autonome ESP32 & LabVIEW" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge purple-b">RÉALISATION</span>
+            <img src="images/dsp-audio-filter.png" alt="Filtrage temps réel d'un signal audio sur DSP TMS320C6713" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <span class="proj-badge cyan-b">DSP / TEMPS RÉEL</span>
           </div>
           <div class="proj-body">
-            <h3>Véhicule Autonome ESP32 &amp; Projets LabVIEW / DSP</h3>
-            <p>Réalisations embarquées mêlant robotique mobile autonome, instrumentation virtuelle et traitement d'image DSP.</p>
+            <h3>Filtrage Audio Temps Réel (DSP TMS320C6713)</h3>
+            <p>Analyse spectrale, synthèse de filtres numériques et filtrage temps réel d'un signal audio bruité sous MATLAB et carte DSK6713.</p>
             <ul class="proj-points">
-              <li>Véhicule autonome ESP32 (positionnement &amp; détection de couleur)</li>
-              <li>Caméra thermographique IR &amp; éclairage intelligent Arduino/LabVIEW (2025)</li>
-              <li>Détection de plaques d'immatriculation pour parking intelligent sur DSP</li>
+              <li>Chargement et analyse spectrale sous MATLAB (audioread) pour identifier la fréquence parasite du signal bruité</li>
+              <li>Synthèse de filtres numériques (FIR / IIR), contrôle du spectre après filtrage et vérification à l'écoute (audioplayer)</li>
+              <li>Configuration du codec stéréo AIC23 de la carte DSK6713 pour exécuter le filtrage audio en temps réel</li>
             </ul>
-            <div class="proj-tags"><span>ESP32</span><span>Arduino</span><span>LabVIEW</span><span>DSP</span></div>
+            <div class="proj-tags"><span>TMS320C6713</span><span>DSK6713</span><span>Codec AIC23</span><span>MATLAB</span><span>FIR / IIR</span></div>
           </div>
+        </article>
+<!-- Projet 9 : Système d'éclairage domestique intelligent (Arduino & LabVIEW) -->
+        <article class="proj-card" data-cat="embarque">
+          <div class="proj-cover">
+            <img src="images/eclairage-labview.png" alt="Système d'éclairage domestique intelligent avec Arduino et LabVIEW" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+            <span class="proj-badge purple-b">ARDUINO / LABVIEW</span>
+          </div>
+          <div class="proj-body">
+            <h3>Système d'Éclairage Domestique Intelligent (Arduino &amp; LabVIEW)</h3>
+            <p>Système embarqué de commande et de supervision de l'éclairage domestique combinant une carte Arduino et une interface virtuelle sous LabVIEW (2025).</p>
+            <ul class="proj-points">
+              <li>Pilotage et gestion intelligente de l'éclairage domestique via Arduino</li>
+              <li>Conception d'une interface de supervision et de commande en temps réel sous LabVIEW</li>
+              <li>Intégration de la liaison entre la partie matérielle embarquée et le suivi graphique</li>
+            </ul>
+            <div class="proj-tags"><span>Arduino</span><span>LabVIEW</span><span>Domotique</span><span>Supervision</span></div>
+          </div>         
+        </article>
+        <!-- Projet 12 : Portes logiques CMOS -->
+<article class="proj-card" data-cat="fpga">
+  <div class="proj-cover">
+    <img src="cmos.png" alt="Simulation des portes logiques CMOS" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+    <span class="proj-badge cyan-b">CMOS</span>
+  </div>
+  <div class="proj-body">
+    <h3>Simulation des portes logiques CMOS</h3>
+    <p>Conception et simulation électrique des portes logiques de base (NAND, NOR, AND, OR) en technologie CMOS sous Microwind.</p>
+    <ul class="proj-points">
+      <li>Dimensionnement des transistors PMOS / NMOS</li>
+      <li>Analyse des temps de propagation et niveaux logiques</li>
+    </ul>
+    <div class="photo-thumbs">
+      <img src="cmos.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      <img src="cmoss.png" alt="CMOS 2" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      <img src="nand.png" alt="Porte NAND" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      <img src="nor.png" alt="Porte NOR 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+      <img src="norr.png" alt="Porte NOR 2" onclick="openZoom(this.src)" onerror="this.style.display='none'">
+    </div>
+    <div class="proj-tags"><span>Microwind</span><span>CMOS</span><span>NAND / NOR / AND / OR</span></div>
+  </div>
+</article>
         </article>
       </div>
     </div>
@@ -423,7 +451,7 @@
         </div>
         <div>
           <div class="edu-meta"><span class="level green">En cours</span><span class="edu-year">2024 – 2027</span></div>
-          <h3>FST Béni Mellal — Université Sultan Moulay Slimane (USMS)</h3>
+          <h3>Faculté des Sciences et Techniques (FST), Béni Mellal</h3>
           <p>Cycle d'ingénieur d'État en Génie Électrique — Systèmes Embarqués &amp; Informatique Industrielle (3<sup>ème</sup> année)</p>
         </div>
       </div>

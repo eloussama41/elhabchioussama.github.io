@@ -360,11 +360,13 @@ h1 {
 
 .ticker-track {
   display: inline-block;
+  width: max-content;
   font-family: 'JetBrains Mono', Consolas, monospace;
   font-size: 12.5px;
   letter-spacing: 0.03em;
   color: #9ca3af;
-  animation: scrollTicker 36s linear infinite;
+  will-change: transform;
+  animation: scrollTicker 24s linear infinite;
 }
 
 .ticker-track span {
@@ -377,10 +379,9 @@ h1 {
 }
 
 @keyframes scrollTicker {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
-
 /* =========================================================
    2. SHARED SECTION STYLES
    ========================================================= */
@@ -983,26 +984,23 @@ h2 {
    ========================================================= */
 .photo-thumbs {
   display: flex;
-  flex-wrap: wrap;
   gap: 8px;
-  margin-top: 14px;
+  flex-wrap: wrap;
+  margin: 12px 0;
 }
-
 .photo-thumbs img {
-  width: 72px;
-  height: 54px;
+  width: 52px;
+  height: 36px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: 6px;
   cursor: pointer;
-  border: 1px solid var(--border-light);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
-
 .photo-thumbs img:hover {
-  transform: scale(1.05);
-  border-color: var(--accent);
+  transform: scale(1.06);
+  border-color: rgba(212, 175, 55, 0.7);
 }
-
 .dark-thumbs { margin-bottom: 16px; }
 .dark-thumbs img { border-color: rgba(216, 167, 74, 0.3); }
 
@@ -1044,6 +1042,5 @@ h2 {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .ticker-track { animation: none; }
   * { transition-duration: 0.01ms !important; }
 }
