@@ -4,531 +4,276 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Oussama Elhabchi — Portfolio Ingénieur Génie Électrique</title>
-  <meta name="description" content="Portfolio d'Oussama Elhabchi — Élève ingénieur en Génie Électrique (Systèmes Embarqués & Informatique Industrielle) à la FST Béni Mellal. Recherche Stage PFE Février 2027.">
+  <meta name="description" content="Portfolio d'Oussama Elhabchi — Élève ingénieur en Génie Électrique (Systèmes Embarqués &amp; Informatique Industrielle) à la FST Béni Mellal. Recherche Stage PFE Février 2027.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- 1. HERO SOMBRE -->
-  <header class="hero" id="accueil">
-    <nav class="navbar">
-      <div class="logo"><span class="logo-box">O</span> Oussama <strong>ELHABCHI</strong></div>
-      <div class="nav-links">
-        <a href="#competences">Compétences</a>
-        <a href="#experiences">Expériences</a>
-        <a href="#projets">Projets</a>
-        <a href="#formation">Formation</a>
-        <a href="#contact" class="nav-btn">Contact</a>
-      </div>
-    </nav>
-
-    <div class="hero-content">
-      <div class="avatar-wrapper">
-        <img src="profil_pic.png" alt="Oussama Elhabchi" class="avatar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-        <div class="avatar" aria-hidden="true" style="display:none;align-items:center;justify-content:center;background:linear-gradient(135deg,#181e27,#0d1117);font-size:48px;font-weight:800;color:#d8a74a;">OE</div>
-        <span class="pfe-badge">Stage PFE<br>Fév. 2027</span>
-      </div>
-
-      <div class="status-pill"><span class="dot"></span> À la recherche d'un stage PFE – Février 2027 </div>
-
-      <h1>Oussama <span class="cyan">ELHABCHI</span></h1>
-      <p class="subtitle">Élève ingénieur en Génie Électrique — Systèmes Embarqués &amp; Informatique Industrielle</p>
-      <p class="tags">EMBEDDED SYSTEMS &nbsp;|&nbsp; AUTOMOTIVE &nbsp;|&nbsp; ADAS &nbsp;|&nbsp; VHDL / FPGA</p>
-
-      <p class="bio">
-        Étudiant en troisième année du cycle d'ingénieur en Génie Électrique (Systèmes Embarqués et Informatique Industrielle)
-        à la Faculté des Sciences et Techniques de Béni Mellal, Université Sultan Moulay Slimane. Je m'intéresse particulièrement
-        au développement firmware, à l'électronique automobile, aux systèmes ADAS, au Model-Based Design (MBD) et à la conception
-        matérielle numérique (VHDL / FPGA / CMOS). À travers mes expériences professionnelles (Stellantis Kénitra, OCP Group Khouribga)
-        et mes projets techniques, j'ai développé de solides compétences en programmation embarquée, diagnostic CAN/UDS, simulation
-        MIL (MATLAB/Simulink &amp; Stateflow) et supervision industrielle. Actuellement à la recherche d'un stage PFE de 6 mois à
-        partir de début février 2027, je souhaite contribuer à des projets innovants en systèmes embarqués, ADAS, automobile et
-        conception matérielle.
-      </p>
-
-      <div class="contact-inline">
-        <a href="mailto:oussamaelhabchi30@gmail.com">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          oussamaelhabchi30@gmail.com
-        </a>
-        <a href="tel:+212663075697">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          +212 6 63 07 56 97
-        </a>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          Béni Mellal / Khouribga, Maroc
-        </span>
-      </div>
-
-      <div class="actions">
-        <a href="#projets" class="btn btn-primary">Découvrir mes projets ↗</a>
-        <a href="CV_Oussama_Elhabchi.pdf" download="CV_Oussama_Elhabchi.pdf" class="btn btn-outline">Télécharger mon CV</a>
-        <a href="#contact" class="btn btn-outline">Me contacter</a>
-      </div>
-
-      <div class="stats">
-        <div><strong>2</strong><span>Stages industriels</span></div>
-        <div><strong>9</strong><span>Projets techniques</span></div>
-        <div><strong>3</strong><span>Diplômes &amp; cycles</span></div>
-        <div><strong>6 mois</strong><span>Stage PFE Fév. 2027</span></div>
-      </div>
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#accueil">OE.</a>
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      <div class="nav-menu"><a class="nav-link" href="#experiences">Expériences</a><a class="nav-link" href="#projets">Projets</a><a class="nav-link" href="#apropos">À propos</a><a class="nav-link" href="#competences">Compétences</a><a class="nav-cta" href="#contact">Contact</a></div>
     </div>
+  </nav>
 
-    <!-- BANDEAU DÉFILANT BLEU CIEL -->
-    <div class="ticker">
-      <div class="ticker-track">
-        <span>C / C++ Embarqué</span> · <span>STM32 &amp; ESP32</span> · <span>CAN / UDS / LIN</span>. <span> Quartus </span> · <span>ADAS &amp; Cycle en V</span> · <span>MATLAB / Simulink</span> · <span>Stateflow &amp; MBD</span> · <span>VHDL / FPGA (altera)</span> · <span>Microwind &amp; DSCH</span> · <span>Xilinx ISE</span> · <span>Siemens TIA Portal</span> · <span>Profibus &amp; EtherCAT</span> · <span>KiCad &amp; Proteus</span> · <span>Python / ML</span> ·
-        <span>C / C++ Embarqué</span> · <span>STM32 &amp; ESP32</span> · <span>CAN / UDS / LIN</span>. <span> Quartus </span>  · <span>ADAS &amp; Cycle en V</span> · <span>MATLAB / Simulink</span> · <span>Stateflow &amp; MBD</span> · <span>VHDL / FPGA (altera)</span> · <span>Microwind &amp; DSCH</span> · <span>Xilinx ISE</span> · <span>Siemens TIA Portal</span> · <span>Profibus &amp; EtherCAT</span> · <span>KiCad &amp; Proteus</span> · <span>Python / ML</span> ·
+  <header id="accueil" class="hero">
+    <div class="hero-grid"></div>
+    <div class="container hero-row">
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fas fa-bolt"></i> Recherche stage PFE · Février 2027</div>
+        <h1 class="hero-name">Oussama<br><span>Elhabchi</span></h1>
+        <p class="hero-role"><span id="typed-text">Élève ingénieur en Génie Électrique</span></p>
+        <p class="hero-description">Élève ingénieur en Génie Électrique (Systèmes Embarqués et Informatique Industrielle) à la FST de Béni Mellal. Firmware, électronique automobile, ADAS, Model-Based Design et conception numérique VHDL / FPGA.</p>
+        <div class="hero-cta">
+          <a href="#projets" class="btn-hero primary"><i class="fas fa-folder-open"></i> Découvrir mes projets</a>
+          <a href="#contact" class="btn-hero secondary"><i class="fas fa-paper-plane"></i> Me contacter</a>
+        </div>
+        <div class="resume-row">
+          <span class="resume-label"><i class="fas fa-file-alt"></i> CV</span>
+          <a href="CV_Oussama_Elhabchi.pdf" download class="btn-resume"><i class="fas fa-download"></i> Télécharger mon CV</a>
+        </div>
+        <div class="hero-stats"><div><div class="stat-num">2</div><div class="stat-label">Stages industriels</div></div><div><div class="stat-num">9</div><div class="stat-label">Projets techniques</div></div><div><div class="stat-num">3</div><div class="stat-label">Diplômes &amp; cycles</div></div><div><div class="stat-num">6 <span>mois</span></div><div class="stat-label">Stage PFE Fév. 2027</div></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-wrap">
+          <div class="avatar-ring"></div>
+          <div class="avatar-inner"><span>OE</span><img src="profil_pic.png" alt="Oussama Elhabchi" onerror="this.style.display='none'"></div>
+          <div class="floating-badge b1"><i class="fas fa-microchip"></i> STM32 &amp; ESP32</div>
+          <div class="floating-badge b2"><i class="fas fa-car"></i> Automobile &amp; ADAS</div>
+          <div class="floating-badge b3"><i class="fas fa-bolt"></i> VHDL / FPGA</div>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- 2. COMPÉTENCES -->
-  <section class="section" id="competences">
-    <p class="eyebrow">EXPERTISE</p>
-    <h2>Compétences Techniques</h2>
-    <p class="section-sub">Systèmes embarqués, automobile, ADAS, automatisme industriel, microélectronique et simulation — distinguées selon leur niveau de pratique.</p>
-
-    <div class="skills-grid">
-      <div class="skill-card">
-        <div class="icon-sq bg-cyan">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
-        </div>
-        <h3>Systèmes embarqués</h3>
-        <span class="level green">Pratique en projet</span>
-        <ul class="cyan-list">
-          <li>C, C++ &amp; C Embarqué</li>
-          <li>STM32, ESP32, PIC16F  &amp; Arduino</li>
-          <li>Raspberry Pi (BCM2711) &amp;  DSP TMS320C6713</li>
-          <li>MBD (Model-Based Design), Cycle en V &amp; MIL</li>
-          <li>Python &amp; Assembleur </li>
-        </ul>
-      </div>
-
-      <div class="skill-card">
-        <div class="icon-sq bg-blue">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
-        </div>
-        <h3>Automobile &amp; Communication</h3>
-        <span class="level green">Pratique en projet</span>
-        <ul class="cyan-list">
-          <li>Bus CAN, UDS,LIN &amp;CanAlyzer , CANoe, CANdela </li>
-          <li>Protocoles UART, I2C &amp; SPI</li>
-          <li>Systèmes ADAS &amp; assistance à la conduite</li>
-          <li>Modélisation &amp; vérification MIL (Stateflow)</li>
-        </ul>
-      </div>
-
-      <div class="skill-card">
-        <div class="icon-sq bg-emerald">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg>
-        </div>
-        <h3>Automatisme &amp; Industrie</h3>
-        <span class="level green">Pratique en projet</span>
-        <ul class="cyan-list">
-          <li>Siemens TIA Portal / STEP 7</li>
-          <li>Boucles de régulation &amp; contrôle de procédés</li>
-          <li>Électronique de puissance </li>
-        </ul>
-      </div>
-
-      <div class="skill-card">
-        <div class="icon-sq bg-pink">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-        </div>
-        <h3>FPGA, VLSI &amp; Microélectronique</h3>
-        <span class="level blue">Connaissances techniques</span>
-        <ul class="cyan-list">
-          <li>VHDL &amp; synthèse FPGA (Quartus II 9.0, Basys 2)</li>
-          <li>Xilinx ISE Design Suite</li>
-          <li>Microwind &amp; DSCH (layouts CMOS physiques)</li>
-          <li>Technologie des semiconducteurs</li>
-          <li>Microélectronique &amp; optoélectronique</li>
-        </ul>
-      </div>
-
-      <div class="skill-card">
-        <div class="icon-sq bg-purple">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
-        </div>
-        <h3>Simulation, Électronique &amp; IA</h3>
-        <span class="level green">Pratique en projet</span>
-        <ul class="cyan-list">
-          <li>MATLAB / Simulink, Stateflow &amp; Polyspace</li>
-          <li>STM32CubeIDE, Arduino IDE &amp; MikroC Pro</li>
-          <li>KiCad (PCB), Proteus &amp; PSpice</li>
-          <li>LabVIEW (acquisition &amp; supervision)</li>
-          <li>Machine Learning Python (scikit learn,Random Forest, KNN)</li>
-          <li>Vision embarquée : OpenCV &amp; MediaPipe (Raspberry Pi 4)</li>
-        </ul>
-      </div>
-
-      <div class="skill-card">
-        <div class="icon-sq bg-cyan">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
-        </div>
-        <h3>Langues &amp; Mobilité</h3>
-        <ul class="cyan-list" style="margin-top: 14px;">
-          <li>Arabe — langue maternelle</li>
-          <li>Français — courant </li>
-          <li>Anglais — courant</li>
-          <li>Permis de conduire catégorie B (+ de 2 ans)</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3. EXPÉRIENCES -->
-  <section class="section section-white" id="experiences">
-    <p class="eyebrow">PARCOURS</p>
-    <h2>Expériences Professionnelles</h2>
-    <p class="section-sub">Des expériences terrain en diagnostic automobile embarqué, supervision industrielle et formation technique en robotique.</p>
-
-    <div class="alt-timeline">
-      <div class="tl-item left">
-        <span class="tl-dot"></span>
-        <div class="tl-card">
-          <div class="tl-badges"><span class="b-cyan">JUIN – AOÛT 2026</span><span class="b-gray">STAGE PFA</span><span class="b-purple">AUTOMOBILE</span></div>
-          <h3>Stage PFA en Systèmes Embarqués</h3>
-          <p class="tl-company">STELLANTIS — Kénitra</p>
-          <ul class="cyan-list">
-            <li>Développement d'un banc de test de diagnostic hors-bord autonome à base d'ESP32 pour calculateurs d'aide au stationnement (AAS, réf. 9859632380).</li>
-            <li>Implémentation des communications CAN et des services de diagnostic UDS via transceiver SN65HVD230.</li>
-            <li>Mesure de courant high-side via capteur INA169 sous alimentation 12 V pour la validation électrique du calculateur.</li>
-          </ul>
-          <!-- Décommentez et ajoutez vos propres photos dans images/ :
-          <div class="photo-thumbs">
-            <img src="images/stellantis-1.jpg" alt="Banc de diagnostic AAS 1" onclick="openZoom(this.src)">
-            <img src="images/stellantis-2.jpg" alt="Banc de diagnostic AAS 2" onclick="openZoom(this.src)">
+  <section id="experiences" class="bg-gray">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-label">Parcours</span><h2 class="section-title">Expériences <span>Professionnelles</span></h2><p class="section-subtitle">Diagnostic automobile embarqué, supervision industrielle et formation technique en robotique.</p></div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div><h3 class="timeline-role">Stage PFA en Systèmes Embarqués</h3><div class="timeline-company">STELLANTIS · Kénitra</div></div>
+              <span class="timeline-badge">Stage PFA · Automobile</span>
+            </div>
+            <div class="timeline-date"><i class="far fa-calendar-alt"></i> Juin – Août 2026</div>
+            <ul class="timeline-bullets"><li>Développement d'un banc de test de diagnostic hors-bord autonome à base d'ESP32 pour calculateurs d'aide au stationnement (AAS, réf. 9859632380).</li><li>Implémentation des communications CAN et des services de diagnostic UDS via transceiver SN65HVD230.</li><li>Mesure de courant high-side via capteur INA169 sous alimentation 12 V pour la validation électrique du calculateur.</li></ul>
           </div>
-          -->
         </div>
-      </div>
-
-      <div class="tl-item right">
-        <span class="tl-dot"></span>
-        <div class="tl-card">
-          <div class="tl-badges"><span class="b-cyan">JUIN – JUIL. 2025</span><span class="b-gray">INITIATION</span><span class="b-purple">INDUSTRIEL</span></div>
-          <h3>Stage d'Initiation &amp; Supervision Industrielle</h3>
-          <p class="tl-company">OCP Group — Khouribga</p>
-          <ul class="cyan-list">
-            <li>Analyse de l'architecture du réseau de communication ABB DCS au sein de la laverie.</li>
-            <li>Étude et diagnostic des anomalies sur le réseau industriel Profibus.</li>
-            <li>Analyse des boucles de régulation et de contrôle de procédés industriels.</li>
-          </ul>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div><h3 class="timeline-role">Stage d'Initiation &amp; Supervision Industrielle</h3><div class="timeline-company">OCP Group · Khouribga</div></div>
+              <span class="timeline-badge">Initiation · Industriel</span>
+            </div>
+            <div class="timeline-date"><i class="far fa-calendar-alt"></i> Juin – Juil. 2025</div>
+            <ul class="timeline-bullets"><li>Analyse de l'architecture du réseau de communication ABB DCS au sein de la laverie.</li><li>Étude et diagnostic des anomalies sur le réseau industriel Profibus.</li><li>Analyse des boucles de régulation et de contrôle de procédés industriels.</li></ul>
+          </div>
         </div>
-      </div>
-
-      <div class="tl-item left">
-        <span class="tl-dot"></span>
-        <div class="tl-card">
-          <div class="tl-badges"><span class="b-cyan">2024 – 2026</span><span class="b-gray">ROBOTIQUE</span><span class="b-purple">LEADERSHIP</span></div>
-          <h3>Formateur Technique &amp; Membre Actif</h3>
-          <p class="tl-company">Clubs EMBATRIC &amp; BEI — FST Béni Mellal</p>
-          <ul class="cyan-list">
-            <li>Animation d'ateliers pratiques : Arduino, STM32, Raspberry Pi, capteurs et programmation embarquée.</li>
-            <li>Membre actif du bureau du Bureau des Étudiants en Ingénierie (BEI) et du club robotique EMBATRIC.</li>
-          </ul>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot gold"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div><h3 class="timeline-role">Formateur Technique &amp; Membre Actif</h3><div class="timeline-company">Clubs EMBATRIC &amp; BEI · FST Béni Mellal</div></div>
+              <span class="timeline-badge gold">Robotique · Leadership</span>
+            </div>
+            <div class="timeline-date"><i class="far fa-calendar-alt"></i> 2024 – 2026</div>
+            <ul class="timeline-bullets"><li>Animation d'ateliers pratiques : Arduino, STM32, Raspberry Pi, capteurs et programmation embarquée.</li><li>Membre actif du Bureau des Étudiants en Ingénierie (BEI) et du club robotique EMBATRIC.</li></ul>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 4. PROJETS SOMBRES AVEC FILTRES & ZOOM -->
-  <section class="projects-dark" id="projets">
-    <div class="projects-inner">
-      <p class="eyebrow" style="color: var(--cyan);">RÉALISATIONS</p>
-      <h2 style="color: #fff;">Projets Académiques &amp; Personnels</h2>
-      <p class="section-sub" style="color: #94a3b8;">Des projets concrets — de l'électronique automobile et ADAS aux systèmes embarqués, PCB, FPGA, CMOS et Machine Learning.</p>
-
-      <div class="proj-filters">
-        <button class="pf-btn active" onclick="filterProjects('all', this)">Tous (10)</button>
-        <button class="pf-btn" onclick="filterProjects('automobile', this)">Automobile / ADAS</button>
-        <button class="pf-btn" onclick="filterProjects('embarque', this)">Embarqué &amp; PCB</button>
-        <button class="pf-btn" onclick="filterProjects('fpga', this)">FPGA / CMOS</button>
-        <button class="pf-btn" onclick="filterProjects('ia', this)">IA &amp; Simulation</button>
-      </div>
-
-      <div class="proj-grid">
-        <!-- Projet 1 -->
-        <article class="proj-card" data-cat="automobile embarque">
-          <div class="proj-cover">
-            <img src="imagesbanc-aas.png" alt="Banc de Diagnostic ECU AAS" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge gold">AUTOMOBILE / UDS</span>
-          </div>
-          <div class="proj-body">
-            <h3>Banc de Diagnostic ECU AAS (ESP32 / CAN / UDS)</h3>
-            <p>Banc de test hors-bord autonome conçu pour diagnostiquer et valider les calculateurs d'aide au stationnement (9859632380).</p>
-            <ul class="proj-points">
-              <li>Carte ESP32 NODE32S avec transceiver CAN SN65HVD230</li>
-              <li>Mesure de courant high-side via capteur INA169 (alimentation 12 V)</li>
-              <li>Requêtes de diagnostic UDS sur bus CAN</li>
-            </ul>
-            <div class="proj-tags"><span>ESP32</span><span>CAN</span><span>UDS</span><span>INA169</span><span>SN65HVD230</span></div>
+  <section id="projets">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-label">Réalisations</span><h2 class="section-title">Mes <span>Projets</span></h2><p class="section-subtitle">De l'électronique automobile et ADAS aux systèmes embarqués, FPGA, CMOS et Machine Learning.</p></div>
+      <div class="project-filter reveal"><button type="button" class="filter-btn active" data-filter="all">Tous (9)</button><button type="button" class="filter-btn" data-filter="automobile">Automobile / ADAS</button><button type="button" class="filter-btn" data-filter="embarque">Embarqué &amp; PCB</button><button type="button" class="filter-btn" data-filter="fpga">FPGA / CMOS</button><button type="button" class="filter-btn" data-filter="ia">IA &amp; Simulation</button></div>
+      <div class="project-grid">
+        <article class="project-card reveal featured" data-cat="automobile embarque">
+          <span class="featured-label">⭐ Phare</span>
+          <div class="project-img-wrap"><i class="fas fa-car project-icon" aria-hidden="true"></i><img src="imagesbanc-aas.png" alt="Banc de diagnostic ECU AAS" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">Automobile · UDS</div>
+            <h3 class="project-title">Banc de Diagnostic ECU AAS (ESP32 / CAN / UDS)</h3>
+            <p class="project-desc">Banc de test hors-bord autonome conçu pour diagnostiquer et valider les calculateurs d'aide au stationnement (9859632380).</p>
+            <ul class="project-points"><li>Carte ESP32 NODE32S avec transceiver CAN SN65HVD230</li><li>Mesure de courant high-side via capteur INA169 (alimentation 12 V)</li><li>Requêtes de diagnostic UDS sur bus CAN</li></ul>
+            
+            <div class="project-tags"><span class="p-tag">ESP32</span><span class="p-tag">CAN</span><span class="p-tag">UDS</span><span class="p-tag">INA169</span><span class="p-tag">SN65HVD230</span></div>
           </div>
         </article>
-
-       <!-- Projet 2 -->
-        <article class="proj-card" data-cat="automobile embarque ia">
-          <div class="proj-cover">
-            <img src="images/fatigue-adas.png" alt="Détection de Fatigue Conducteur sur Raspberry Pi 4" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge cyan-b">ADAS / IA</span>
-          </div>
-          <div class="proj-body">
-            <h3>Détection de Fatigue Conducteur &amp; Assistance ADAS</h3>
-            <p>Système embarqué de vision par ordinateur et de traitement du signal en 7 phases pour détecter la somnolence et sécuriser la conduite autonome.</p>
-            <ul class="proj-points">
-              <li>Détection faciale et oculaire sur Raspberry Pi 4 avec caméra Raspberry Pi (OpenCV, MediaPipe) et calcul PERCLOS</li>
-              <li>Alertes ESP32 (buzzer, vibration, voix) &amp; feux de détresse LED</li>
-              <li>Changement de voie ultrasons, régulation vitesse &amp; arrêt simulé</li>
-            </ul>
-            <div class="proj-tags"><span>Raspberry Pi 4</span><span>OpenCV</span><span>MediaPipe</span><span>PERCLOS</span><span>ESP32</span><span>ADAS</span></div>
+        <article class="project-card reveal featured" data-cat="automobile embarque ia">
+          <span class="featured-label">⭐ Phare</span>
+          <div class="project-img-wrap"><i class="fas fa-eye project-icon" aria-hidden="true"></i><img src="images/fatigue-adas.png" alt="Détection de fatigue conducteur sur Raspberry Pi 4" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">ADAS · IA</div>
+            <h3 class="project-title">Détection de Fatigue Conducteur &amp; Assistance ADAS</h3>
+            <p class="project-desc">Système embarqué de vision par ordinateur et de traitement du signal en 7 phases pour détecter la somnolence et sécuriser la conduite autonome.</p>
+            <ul class="project-points"><li>Détection faciale et oculaire sur Raspberry Pi 4 avec caméra (OpenCV, MediaPipe) et calcul PERCLOS</li><li>Alertes ESP32 (buzzer, vibration, voix) &amp; feux de détresse LED</li><li>Changement de voie par ultrasons, régulation de vitesse &amp; arrêt simulé</li></ul>
+            
+            <div class="project-tags"><span class="p-tag">Raspberry Pi 4</span><span class="p-tag">OpenCV</span><span class="p-tag">MediaPipe</span><span class="p-tag">PERCLOS</span><span class="p-tag">ESP32</span><span class="p-tag">ADAS</span></div>
           </div>
         </article>
-
-        <!-- Projet 3 -->
-        <article class="proj-card" data-cat="automobile ia">
-          <div class="proj-cover">
-            <img src="imageslighting-mil.png" alt="Logique d'Éclairage Automobile MIL" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge cyan-b">SIMULINK / MIL</span>
-          </div>
-          <div class="proj-body">
-            <h3>Logique d'Éclairage Extérieur Automobile (MIL)</h3>
-            <p>Modélisation et vérification Model-in-the-Loop sous MATLAB/Simulink Stateflow de la gestion des feux extérieurs.</p>
-            <ul class="proj-points">
-              <li>Commutateur rotatif, feux de croisement, de route et antibrouillard</li>
-              <li>Simulation à pas fixe de 0,004 s sur scénarios 0–60 s (tempo 12 s)</li>
-            </ul>
-            <div class="photo-thumbs">
-      <img src="subsys.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-       <img src="foglights.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-       <img src="mainchart.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      </div>
-            <div class="proj-tags"><span>MATLAB</span><span>Simulink</span><span>Stateflow</span><span>MIL</span><span>MBD</span></div>
+        <article class="project-card reveal" data-cat="automobile ia">
+          
+          <div class="project-img-wrap"><i class="fas fa-lightbulb project-icon" aria-hidden="true"></i><img src="imageslighting-mil.png" alt="Logique d&#x27;éclairage automobile MIL" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">Simulink · MIL</div>
+            <h3 class="project-title">Logique d'Éclairage Extérieur Automobile (MIL)</h3>
+            <p class="project-desc">Modélisation et vérification Model-in-the-Loop sous MATLAB/Simulink Stateflow de la gestion des feux extérieurs.</p>
+            <ul class="project-points"><li>Commutateur rotatif, feux de croisement, de route et antibrouillard</li><li>Simulation à pas fixe de 0,004 s sur scénarios 0–60 s (tempo 12 s)</li></ul>
+            <div class="photo-thumbs"><img src="subsys.png" alt="Sous-système" class="zoomable" onerror="this.style.display='none'"><img src="foglights.png" alt="Feux antibrouillard" class="zoomable" onerror="this.style.display='none'"><img src="mainchart.png" alt="Diagramme principal" class="zoomable" onerror="this.style.display='none'"></div>
+            <div class="project-tags"><span class="p-tag">MATLAB</span><span class="p-tag">Simulink</span><span class="p-tag">Stateflow</span><span class="p-tag">MIL</span><span class="p-tag">MBD</span></div>
           </div>
         </article>
-
-      
-        <!-- Projet 5 -->
-        <article class="proj-card" data-cat="fpga">
-          <div class="proj-cover">
-            <img src="imagesring-osc-cmos.png" alt="Oscillateur en Anneau CMOS 5 Étages" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge cyan-b">CMOS / VLSI</span>
-          </div>
-          <div class="proj-body">
-            <h3>Oscillateur en Anneau CMOS 5 Étages</h3>
-            <p>Conception microélectronique et dessin des masques physiques d'un oscillateur en anneau à 5 inverseurs CMOS.</p>
-            <ul class="proj-points">
-              <li>Saisie schématique logique et simulation sous DSCH</li>
-              <li>Layout physique et simulation fréquentielle sous Microwind (2026)</li>
-            </ul>
-               <div class="photo-thumbs">
-      <img src="simulatio_ocs.png " alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-       <img src="layoutfinal.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      </div>
-            <div class="proj-tags"><span>Microwind</span><span>DSCH</span><span>CMOS</span><span>VLSI</span></div>
+        <article class="project-card reveal" data-cat="fpga">
+          
+          <div class="project-img-wrap"><i class="fas fa-wave-square project-icon" aria-hidden="true"></i><img src="imagesring-osc-cmos.png" alt="Oscillateur en anneau CMOS 5 étages" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">CMOS · VLSI</div>
+            <h3 class="project-title">Oscillateur en Anneau CMOS 5 Étages</h3>
+            <p class="project-desc">Conception microélectronique et dessin des masques physiques d'un oscillateur en anneau à 5 inverseurs CMOS.</p>
+            <ul class="project-points"><li>Saisie schématique logique et simulation sous DSCH</li><li>Layout physique et simulation fréquentielle sous Microwind (2026)</li></ul>
+            <div class="photo-thumbs"><img src="simulatio_ocs.png" alt="Simulation" class="zoomable" onerror="this.style.display='none'"><img src="layoutfinal.png" alt="Layout final" class="zoomable" onerror="this.style.display='none'"></div>
+            <div class="project-tags"><span class="p-tag">Microwind</span><span class="p-tag">DSCH</span><span class="p-tag">CMOS</span><span class="p-tag">VLSI</span></div>
           </div>
         </article>
-
-        <!-- Projet 6 -->
-        <article class="proj-card" data-cat="fpga">
-          <div class="proj-cover">
-            <img src="imagescounter-cmo.png" alt="Compteur Binaire 4 Bits CMOS & FPGA" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge cyan-b">VHDL / FPGA</span>
-          </div>
-          <div class="proj-body">
-            <h3>Compteur binaire synchrone (conception en VHDL)  &amp; VHDL / Quartus </h3>
-            <p>Conception, modélisation RTL et validation d’un compteur binaire synchrone 8 bits (modulo 256, de 0 à 255) en VHDL sous Intel Quartus II 9.0.</p>
-            <ul class="proj-points">
-              
-              <li>Architecture synchrone 8 bits cadencée sur front d’horloge commun, avec remise à zéro et rebouclage automatique de 255 à 0</li>
-              <li>Compilation, synthèse logique et vérification par simulation temporelle (chronogrammes des sorties Q[7:0]) sous Intel Quartus II 9.0</li>
-            </ul>
-            <div class="photo-thumbs">
-      <img src="codevhdl.png " alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      </div>
-            <div class="proj-tags"><span>Quartus II</span><span>VHDL</span><span>FPGA</span><span>RTL</span></div>
+        <article class="project-card reveal" data-cat="fpga">
+          
+          <div class="project-img-wrap"><i class="fas fa-microchip project-icon" aria-hidden="true"></i><img src="imagescounter-cmo.png" alt="Compteur binaire synchrone 8 bits" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">VHDL · FPGA</div>
+            <h3 class="project-title">Compteur Binaire Synchrone 8 Bits (VHDL / Quartus II)</h3>
+            <p class="project-desc">Conception, modélisation RTL et validation d'un compteur binaire synchrone 8 bits (modulo 256, de 0 à 255) en VHDL sous Intel Quartus II 9.0.</p>
+            <ul class="project-points"><li>Architecture synchrone cadencée sur front d'horloge commun, avec remise à zéro et rebouclage automatique de 255 à 0</li><li>Compilation, synthèse logique et vérification par simulation temporelle (chronogrammes des sorties Q[7:0])</li></ul>
+            <div class="photo-thumbs"><img src="codevhdl.png" alt="Code VHDL" class="zoomable" onerror="this.style.display='none'"></div>
+            <div class="project-tags"><span class="p-tag">Quartus II</span><span class="p-tag">VHDL</span><span class="p-tag">FPGA</span><span class="p-tag">RTL</span></div>
           </div>
         </article>
-
-      
-
-        <!-- Projet 10 : Régulation de vitesse moteur CC (PIC16F877A) -->
-        <article class="proj-card" data-cat="embarque">
-          <div class="proj-cover">
-            <img src="imagespic-moteur-cc.png.jpeg" alt="Régulation de vitesse d'un moteur CC avec PIC16F877A" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge gold">PIC / ASSERVISSEMENT</span>
-          </div>
-          <div class="proj-body">
-            <h3>Régulation de Vitesse d'un Moteur CC (PIC16F877A)</h3>
-            <p>Système embarqué de mesure de vitesse et de régulation d'un moteur à courant continu conçu et simulé sous Proteus.</p>
-            <ul class="proj-points">
-              <li>Acquisition du codeur incrémental (MOTOR-ENCODER) via le périphérique CCP2 en mode capture</li>
-              <li>Commande du moteur via demi-pont en H L293D (+5 V / +12 V) et consigne par potentiomètre avec voltmètre (RA0/AN0)</li>
-              <li>Affichage sur LCD1602 en I2C (SCL/SDA avec résistances de pull-up 4,7 kΩ) et implémentation de régulateurs de vitesse</li>
-            </ul>
-            <div class="photo-thumbs">
-      <img src="schéma.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      </div>
-            <div class="proj-tags"><span>PIC16F877A</span><span>CCP2 Capture</span><span>L293D</span><span>I2C / LCD1602</span><span>Proteus</span></div>
+        <article class="project-card reveal" data-cat="embarque">
+          
+          <div class="project-img-wrap"><i class="fas fa-gauge-high project-icon" aria-hidden="true"></i><img src="imagespic-moteur-cc.png.jpeg" alt="Régulation de vitesse d&#x27;un moteur CC" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">PIC · Asservissement</div>
+            <h3 class="project-title">Régulation de Vitesse d'un Moteur CC (PIC16F877A)</h3>
+            <p class="project-desc">Système embarqué de mesure de vitesse et de régulation d'un moteur à courant continu conçu et simulé sous Proteus.</p>
+            <ul class="project-points"><li>Acquisition du codeur incrémental (MOTOR-ENCODER) via le périphérique CCP2 en mode capture</li><li>Commande du moteur via demi-pont en H L293D (+5 V / +12 V) et consigne par potentiomètre avec voltmètre (RA0/AN0)</li><li>Affichage sur LCD1602 en I2C (SCL/SDA avec résistances de pull-up 4,7 kΩ) et implémentation de régulateurs de vitesse</li></ul>
+            <div class="photo-thumbs"><img src="schéma.png" alt="Schéma" class="zoomable" onerror="this.style.display='none'"></div>
+            <div class="project-tags"><span class="p-tag">PIC16F877A</span><span class="p-tag">CCP2 Capture</span><span class="p-tag">L293D</span><span class="p-tag">I2C / LCD1602</span><span class="p-tag">Proteus</span></div>
           </div>
         </article>
-
-        <!-- Projet 11 : Filtrage audio temps réel sur DSP TMS320C6713 -->
-        <article class="proj-card" data-cat="embarque ia">
-          <div class="proj-cover">
-            <img src="imagesdsp-audio-filter.png" alt="Filtrage temps réel d'un signal audio sur DSP TMS320C6713" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge cyan-b">DSP / TEMPS RÉEL</span>
-          </div>
-          <div class="proj-body">
-            <h3>Filtrage Audio Temps Réel (DSP TMS320C6713)</h3>
-            <p>Analyse spectrale, synthèse de filtres numériques et filtrage temps réel d'un signal audio bruité sous MATLAB et carte DSK6713.</p>
-            <ul class="proj-points">
-              <li>Chargement et analyse spectrale sous MATLAB (audioread) pour identifier la fréquence parasite du signal bruité</li>
-              <li>Synthèse de filtres numériques (FIR / IIR), contrôle du spectre après filtrage et vérification à l'écoute (audioplayer)</li>
-              <li>Configuration du codec stéréo AIC23 de la carte DSK6713 pour exécuter le filtrage audio en temps réel</li>
-            </ul>
-            <div class="proj-tags"><span>TMS320C6713</span><span>DSK6713</span><span>Codec AIC23</span><span>MATLAB</span><span>FIR / IIR</span></div>
+        <article class="project-card reveal" data-cat="embarque ia">
+          
+          <div class="project-img-wrap"><i class="fas fa-music project-icon" aria-hidden="true"></i><img src="imagesdsp-audio-filter.png" alt="Filtrage audio temps réel sur DSP" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">DSP · Temps réel</div>
+            <h3 class="project-title">Filtrage Audio Temps Réel (DSP TMS320C6713)</h3>
+            <p class="project-desc">Analyse spectrale, synthèse de filtres numériques et filtrage temps réel d'un signal audio bruité sous MATLAB et carte DSK6713.</p>
+            <ul class="project-points"><li>Chargement et analyse spectrale sous MATLAB (audioread) pour identifier la fréquence parasite</li><li>Synthèse de filtres numériques (FIR / IIR), contrôle du spectre et vérification à l'écoute (audioplayer)</li><li>Configuration du codec stéréo AIC23 de la carte DSK6713 pour le filtrage en temps réel</li></ul>
+            
+            <div class="project-tags"><span class="p-tag">TMS320C6713</span><span class="p-tag">DSK6713</span><span class="p-tag">Codec AIC23</span><span class="p-tag">MATLAB</span><span class="p-tag">FIR / IIR</span></div>
           </div>
         </article>
-<!-- Projet 9 : Système d'éclairage domestique intelligent (Arduino & LabVIEW) -->
-        <article class="proj-card" data-cat="embarque">
-          <div class="proj-cover">
-            <img src="images/eclairage-labview.png" alt="Système d'éclairage domestique intelligent avec Arduino et LabVIEW" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-            <span class="proj-badge purple-b">ARDUINO / LABVIEW</span>
+        <article class="project-card reveal" data-cat="embarque">
+          
+          <div class="project-img-wrap"><i class="fas fa-house-signal project-icon" aria-hidden="true"></i><img src="images/eclairage-labview.png" alt="Éclairage domestique Arduino et LabVIEW" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">Arduino · LabVIEW</div>
+            <h3 class="project-title">Système d'Éclairage Domestique Intelligent</h3>
+            <p class="project-desc">Système embarqué de commande et de supervision de l'éclairage domestique combinant une carte Arduino et une interface virtuelle sous LabVIEW (2025).</p>
+            <ul class="project-points"><li>Pilotage et gestion intelligente de l'éclairage via Arduino</li><li>Interface de supervision et de commande en temps réel sous LabVIEW</li><li>Liaison entre la partie matérielle embarquée et le suivi graphique</li></ul>
+            
+            <div class="project-tags"><span class="p-tag">Arduino</span><span class="p-tag">LabVIEW</span><span class="p-tag">Domotique</span><span class="p-tag">Supervision</span></div>
           </div>
-          <div class="proj-body">
-            <h3>Système d'Éclairage Domestique Intelligent (Arduino &amp; LabVIEW)</h3>
-            <p>Système embarqué de commande et de supervision de l'éclairage domestique combinant une carte Arduino et une interface virtuelle sous LabVIEW (2025).</p>
-            <ul class="proj-points">
-              <li>Pilotage et gestion intelligente de l'éclairage domestique via Arduino</li>
-              <li>Conception d'une interface de supervision et de commande en temps réel sous LabVIEW</li>
-              <li>Intégration de la liaison entre la partie matérielle embarquée et le suivi graphique</li>
-            </ul>
-            <div class="proj-tags"><span>Arduino</span><span>LabVIEW</span><span>Domotique</span><span>Supervision</span></div>
-          </div>         
         </article>
-        <!-- Projet 12 : Portes logiques CMOS -->
-<article class="proj-card" data-cat="fpga">
-  <div class="proj-cover">
-    <img src="cmos.png" alt="Simulation des portes logiques CMOS" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-    <span class="proj-badge cyan-b">CMOS</span>
-  </div>
-  <div class="proj-body">
-    <h3>Simulation des portes logiques CMOS</h3>
-    <p>Conception et simulation électrique des portes logiques de base (NAND, NOR, AND, OR) en technologie CMOS sous Microwind.</p>
-    <ul class="proj-points">
-      <li>Dimensionnement des transistors PMOS / NMOS</li>
-      <li>Analyse des temps de propagation et niveaux logiques</li>
-    </ul>
-    <div class="photo-thumbs">
-      <img src="cmos.png" alt="CMOS 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      <img src="cmoss.png" alt="CMOS 2" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      <img src="nand.png" alt="Porte NAND" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      <img src="nor.png" alt="Porte NOR 1" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-      <img src="norr.png" alt="Porte NOR 2" onclick="openZoom(this.src)" onerror="this.style.display='none'">
-    </div>
-    <div class="proj-tags"><span>Microwind</span><span>CMOS</span><span>NAND / NOR / AND / OR</span></div>
-  </div>
-</article>
+        <article class="project-card reveal" data-cat="fpga">
+          
+          <div class="project-img-wrap"><i class="fas fa-microchip project-icon" aria-hidden="true"></i><img src="cmos.png" alt="Simulation des portes logiques CMOS" class="zoomable" onerror="this.style.display='none'"></div>
+          <div class="project-body">
+            <div class="project-category">CMOS</div>
+            <h3 class="project-title">Simulation des Portes Logiques CMOS</h3>
+            <p class="project-desc">Conception et simulation électrique des portes logiques de base (NAND, NOR, AND, OR) en technologie CMOS sous Microwind.</p>
+            <ul class="project-points"><li>Dimensionnement des transistors PMOS / NMOS</li><li>Analyse des temps de propagation et niveaux logiques</li></ul>
+            <div class="photo-thumbs"><img src="cmos.png" alt="CMOS 1" class="zoomable" onerror="this.style.display='none'"><img src="cmoss.png" alt="CMOS 2" class="zoomable" onerror="this.style.display='none'"><img src="nand.png" alt="Porte NAND" class="zoomable" onerror="this.style.display='none'"><img src="nor.png" alt="Porte NOR 1" class="zoomable" onerror="this.style.display='none'"><img src="norr.png" alt="Porte NOR 2" class="zoomable" onerror="this.style.display='none'"></div>
+            <div class="project-tags"><span class="p-tag">Microwind</span><span class="p-tag">CMOS</span><span class="p-tag">NAND / NOR / AND / OR</span></div>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 5. FORMATION -->
-  <section class="section section-white" id="formation">
-    <p class="eyebrow">PARCOURS ACADÉMIQUE</p>
-    <h2>Formation</h2>
-    <div class="edu-stack">
-      <div class="edu-card">
-        <div class="icon-sq bg-cyan">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-        </div>
-        <div>
-          <div class="edu-meta"><span class="level green">En cours</span><span class="edu-year">2024 – 2027</span></div>
-          <h3>Faculté des Sciences et Techniques (FST), Béni Mellal</h3>
-          <p>Cycle d'ingénieur d'État en Génie Électrique — Systèmes Embarqués &amp; Informatique Industrielle (3<sup>ème</sup> année)</p>
-        </div>
+  <section id="apropos" class="bg-fade">
+    <div class="container about-row">
+      <div class="reveal">
+        <span class="section-label">Qui suis-je</span>
+        <h2 class="section-title">Concevoir. Tester.<br><span>Valider.</span></h2>
+        <div class="divider-dot"><span></span><em></em><span></span></div>
+        <p class="about-intro">Je suis <strong>Oussama Elhabchi</strong>, étudiant en troisième année du cycle d'ingénieur en Génie Électrique à la <strong>Faculté des Sciences et Techniques de Béni Mellal</strong>, Université Sultan Moulay Slimane.</p>
+        <p class="about-intro">Je m'intéresse particulièrement au <strong>développement firmware</strong>, à l'<strong>électronique automobile</strong>, aux <strong>systèmes ADAS</strong>, au <strong>Model-Based Design</strong> et à la <strong>conception matérielle numérique</strong> (VHDL / FPGA / CMOS).</p>
+        <p class="about-intro">Chez <strong>Stellantis</strong> et <strong>OCP Group</strong>, et à travers mes projets, j'ai développé des compétences en programmation embarquée, diagnostic CAN/UDS, simulation MIL et supervision industrielle.</p>
       </div>
-
-      <div class="edu-card">
-        <div class="icon-sq bg-blue">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-        </div>
-        <div>
-          <div class="edu-meta"><span class="b-cyan">2022 – 2024</span><span class="edu-year">Béni Mellal, Maroc</span></div>
-          <h3>Faculté des Sciences et Techniques (FST), Béni Mellal</h3>
-          <p>DEUST en Génie Électrique et Mécanique</p>
-        </div>
+      <div class="reveal" id="formation">
+        <div class="about-card"><div class="about-card-icon"><i class="fas fa-graduation-cap"></i></div><h3>FST Béni Mellal — Cycle d'ingénieur d'État</h3><p>Génie Électrique : Systèmes Embarqués &amp; Informatique Industrielle · 2024 – 2027 (en cours)</p></div>
+        <div class="about-card"><div class="about-card-icon"><i class="fas fa-flask"></i></div><h3>FST Béni Mellal — DEUST</h3><p>Génie Électrique et Mécanique · 2022 – 2024</p></div>
+        <div class="about-card"><div class="about-card-icon"><i class="fas fa-school"></i></div><h3>Lycée Ibn Yassine, Khouribga</h3><p>Baccalauréat Technique, Génie Électrique · 2020 – 2021</p></div>
       </div>
+    </div>
+  </section>
 
-      <div class="edu-card">
-        <div class="icon-sq bg-emerald">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+  <section id="competences" class="bg-dark">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-label">Expertise</span><h2 class="section-title">Compétences <span>Techniques</span></h2><p class="section-subtitle">Distinguées selon leur niveau de pratique.</p></div>
+      <div class="skills-grid"><div class="skill-card"><div class="cert-icon"><i class="fas fa-microchip"></i></div><h3>Systèmes embarqués</h3><span class="level">Pratique en projet</span><ul class="skill-list"><li>C, C++ &amp; C Embarqué</li><li>STM32, ESP32, PIC16F &amp; Arduino</li><li>Raspberry Pi (BCM2711) &amp; DSP TMS320C6713</li><li>MBD (Model-Based Design), Cycle en V &amp; MIL</li><li>Python &amp; Assembleur</li></ul></div><div class="skill-card"><div class="cert-icon"><i class="fas fa-car"></i></div><h3>Automobile &amp; Communication</h3><span class="level">Pratique en projet</span><ul class="skill-list"><li>Bus CAN, UDS, LIN, CANalyzer, CANoe, CANdela</li><li>Protocoles UART, I2C &amp; SPI</li><li>Systèmes ADAS &amp; assistance à la conduite</li><li>Modélisation &amp; vérification MIL (Stateflow)</li></ul></div><div class="skill-card"><div class="cert-icon"><i class="fas fa-industry"></i></div><h3>Automatisme &amp; Industrie</h3><span class="level">Pratique en projet</span><ul class="skill-list"><li>Siemens TIA Portal / STEP 7</li><li>Boucles de régulation &amp; contrôle de procédés</li><li>Électronique de puissance</li></ul></div><div class="skill-card"><div class="cert-icon"><i class="fas fa-bolt"></i></div><h3>FPGA, VLSI &amp; Microélectronique</h3><span class="level">Connaissances techniques</span><ul class="skill-list"><li>VHDL &amp; synthèse FPGA (Quartus II 9.0, Basys 2)</li><li>Xilinx ISE Design Suite</li><li>Microwind &amp; DSCH (layouts CMOS physiques)</li><li>Technologie des semiconducteurs</li><li>Microélectronique &amp; optoélectronique</li></ul></div><div class="skill-card"><div class="cert-icon"><i class="fas fa-layer-group"></i></div><h3>Simulation, Électronique &amp; IA</h3><span class="level">Pratique en projet</span><ul class="skill-list"><li>MATLAB / Simulink, Stateflow &amp; Polyspace</li><li>STM32CubeIDE, Arduino IDE &amp; MikroC Pro</li><li>KiCad (PCB), Proteus &amp; PSpice</li><li>LabVIEW (acquisition &amp; supervision)</li><li>Machine Learning Python (scikit-learn, Random Forest, KNN)</li><li>Vision embarquée : OpenCV &amp; MediaPipe (Raspberry Pi 4)</li></ul></div><div class="skill-card"><div class="cert-icon"><i class="fas fa-language"></i></div><h3>Langues &amp; Mobilité</h3><ul class="skill-list"><li>Arabe : langue maternelle</li><li>Français : courant</li><li>Anglais : courant</li><li>Permis de conduire catégorie B (+ de 2 ans)</li></ul></div></div>
+    </div>
+    <div class="track-wrapper"><div class="track" id="tech-track"><div class="tech-card"><div class="cert-icon"><i class="fas fa-microchip"></i></div><span>C / C++ Embarqué</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-memory"></i></div><span>STM32 &amp; ESP32</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-network-wired"></i></div><span>CAN / UDS / LIN</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-car-side"></i></div><span>ADAS &amp; Cycle en V</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-chart-line"></i></div><span>MATLAB / Simulink</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-diagram-project"></i></div><span>Stateflow &amp; MBD</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-bolt"></i></div><span>VHDL / FPGA (Altera)</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-code"></i></div><span>Quartus &amp; Xilinx ISE</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-wave-square"></i></div><span>Microwind &amp; DSCH</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-industry"></i></div><span>Siemens TIA Portal</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-ethernet"></i></div><span>Profibus &amp; EtherCAT</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-screwdriver-wrench"></i></div><span>KiCad &amp; Proteus</span></div><div class="tech-card"><div class="cert-icon"><i class="fas fa-brain"></i></div><span>Python / ML</span></div></div></div>
+  </section>
+
+  <section id="contact" class="bg-gray">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-label">Contact</span><h2 class="section-title">Travaillons <span>Ensemble</span></h2><p class="section-subtitle">N'hésitez pas à me contacter.</p></div>
+      <div class="contact-row reveal">
+        <div class="contact-info-card">
+          <h3>Construisons quelque chose de solide.</h3>
+          <p>Je recherche un stage PFE de 6 mois à partir de début février 2027, en systèmes embarqués, ADAS, automobile ou conception matérielle.</p>
+          <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-envelope"></i></div><div><div class="label">E-mail</div><a class="value" href="mailto:oussamaelhabchi30@gmail.com">oussamaelhabchi30@gmail.com</a></div></div>
+          <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-phone"></i></div><div><div class="label">Téléphone</div><a class="value" href="tel:+212663075697">+212 6 63 07 56 97</a></div></div>
+          <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div><div><div class="label">Localisation</div><div class="value">Béni Mellal / Khouribga, Maroc</div></div></div>
+          <div class="contact-social"><a href="https://www.linkedin.com/in/oussama-elhabchi-51b4a7327/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="https://github.com/eloussama41" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a><a href="mailto:oussamaelhabchi30@gmail.com" aria-label="E-mail"><i class="fas fa-envelope"></i></a></div>
         </div>
-        <div>
-          <div class="edu-meta"><span class="b-cyan">2020 – 2021</span><span class="edu-year">Khouribga, Maroc</span></div>
-          <h3>Lycée Ibn Yassine, Khouribga</h3>
-          <p>Baccalauréat Technique — Génie Électrique</p>
+        <div class="contact-form-card">
+          <h3>Envoyez-moi un message</h3>
+          <form id="contactForm">
+            <div class="form-grid">
+              <label>Nom complet<input type="text" id="contactName" placeholder="Votre nom" required></label>
+              <label>Adresse e-mail<input type="email" id="contactEmail" placeholder="vous@exemple.com" required></label>
+              <label class="full">Sujet<input type="text" id="contactSubject" placeholder="Stage PFE / Collaboration / ..."></label>
+              <label class="full">Message<textarea id="contactMessage" rows="5" placeholder="Parlez-moi de votre projet ou de votre offre..." required></textarea></label>
+            </div>
+            <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Envoyer par e-mail</button>
+            <p class="form-note">Votre application de messagerie s'ouvrira avec le message prêt à envoyer.</p>
+          </form>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 6. FOOTER -->
-  <footer class="footer-pro" id="contact">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <span class="logo-box">O</span>
-        <div>
-          <strong>Oussama ELHABCHI</strong>
-          <p>Élève ingénieur Génie Électrique — Systèmes Embarqués, Automobile &amp; ADAS</p>
-        </div>
-      </div>
-      <div class="footer-icons">
-        <a href="mailto:oussamaelhabchi30@gmail.com" aria-label="Email">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-        </a>
-        <a href="tel:+212663075697" aria-label="Téléphone">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/oussama-elhabchi-51b4a7327/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
-        <a href="https://github.com/eloussama41" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-        </a>
-      </div>
+  <footer>
+    <div class="container">
+      <div class="footer-brand">Oussama Elhabchi</div>
+      <p class="footer-tagline">Génie Électrique · Systèmes Embarqués, Automobile &amp; ADAS · Maroc</p>
+      <div class="footer-social"><a href="https://www.linkedin.com/in/oussama-elhabchi-51b4a7327/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i> LinkedIn</a><a href="https://github.com/eloussama41" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a><a href="mailto:oussamaelhabchi30@gmail.com"><i class="fas fa-envelope"></i> E-mail</a></div>
+      <a href="CV_Oussama_Elhabchi.pdf" download class="footer-resume"><i class="fas fa-download"></i> CV (FR)</a>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Oussama ELHABCHI — Béni Mellal / Khouribga, Maroc</span>
-      <a href="https://eloussama41.github.io" target="_blank" rel="noopener noreferrer">eloussama41.github.io →</a>
-    </div>
+    <div class="footer-copyright">© 2026 Oussama ELHABCHI &nbsp;|&nbsp; <a href="https://eloussama41.github.io" target="_blank" rel="noopener noreferrer">eloussama41.github.io</a></div>
   </footer>
 
-  <!-- ZOOM PHOTO PLEIN ÉCRAN -->
-  <div id="zoomModal" class="zoom-modal" onclick="this.classList.remove('open')">
-    <img id="zoomImg" src="" alt="Aperçu agrandi">
-  </div>
+  <button type="button" id="scrollTopBtn" aria-label="Retour en haut"><i class="fas fa-chevron-up"></i></button>
+  <div id="zoomModal" class="zoom-modal"><img id="zoomImg" src="" alt="Aperçu agrandi"></div>
 
-  <script>
-    function filterProjects(cat, btn) {
-      document.querySelectorAll('.pf-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.proj-card').forEach(card => {
-        const cats = (card.dataset.cat || '').split(/\s+/);
-        card.style.display = (cat === 'all' || cats.includes(cat)) ? 'flex' : 'none';
-      });
-    }
-    function openZoom(src) {
-      document.getElementById('zoomImg').src = src;
-      document.getElementById('zoomModal').classList.add('open');
-    }
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') document.getElementById('zoomModal').classList.remove('open');
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
